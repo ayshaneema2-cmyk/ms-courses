@@ -12,6 +12,7 @@ import './styles/landing.css';
 
 function getBatchFromPath(pathname: string): BatchCourse {
   const normalized = pathname.toLowerCase().replace(/\/+$/, '');
+  if (normalized === '') return 'rms';
   if (normalized === '/plus-two' || normalized === '/zms') return 'zms';
   if (normalized === '/sslc' || normalized === '/rms') return 'rms';
   if (normalized === '/class-7-8-9') return 'junior';
